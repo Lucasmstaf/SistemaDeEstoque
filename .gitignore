@@ -1,0 +1,39 @@
+## .NET (C#, VB.NET, F#)
+bin/
+obj/
+out/
+[Bb]in/
+[Oo]bj/
+
+## Visual Studio
+.vs/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Visual Studio Code
+.vscode/
+
+## User-specific files
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Database (SQLite local)
+*.db
+*.db-shm
+*.db-wal
+
+## Logs e arquivos temporários
+*.log
+api_output.log
+
+## Rider / JetBrains
+.idea/
+*.sln.iml
+
+## OS specific files
+.DS_Store
+Thumbs.db

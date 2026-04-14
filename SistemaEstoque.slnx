@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="SistemaEstoque.Api/SistemaEstoque.Api.csproj" />
+  <Project Path="SistemaEstoque.Cli/SistemaEstoque.Cli.csproj" />
+  <Project Path="SistemaEstoque.Shared/SistemaEstoque.Shared.csproj" />
+</Solution>
